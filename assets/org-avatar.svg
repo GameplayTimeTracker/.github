@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Gameplay Time Tracker organization avatar: the app icon (gtt-desktop apps/desktop/src-tauri/icons/app-icon.svg)
+       with a full-bleed background, because GitHub rounds avatars itself.
+       Render it with `rsvg-convert -w 1024 -h 1024 org-avatar.svg -o org-avatar.png`. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3a67"/>
+      <stop offset="1" stop-color="#151b33"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+  <!-- Clock ring -->
+  <circle cx="512" cy="512" r="300" fill="none" stroke="#d8deef" stroke-opacity="0.28" stroke-width="64"/>
+  <!-- Elapsed time: 12 o'clock to 4 o'clock -->
+  <path d="M512 212 A300 300 0 0 1 771.81 662" fill="none" stroke="#f5a524" stroke-width="64" stroke-linecap="round"/>
+  <!-- 12 o'clock tick -->
+  <rect x="496" y="132" width="32" height="56" rx="16" fill="#d8deef"/>
+  <!-- Play mark -->
+  <path d="M462 404 L462 620 L640 512 Z" fill="#ffffff" stroke="#ffffff" stroke-width="40" stroke-linejoin="round"/>
+</svg>
